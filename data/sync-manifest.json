@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "Kantai235/Final-Fantasy-XIV-Ranking-for-TC",
+    "branch": "main",
+    "head_sha": "f6c904688a62dfd639e8f467381eab85b1b940a5",
+    "event": "workflow_dispatch"
+  },
+  "source_snapshot": {
+    "generated_at_iso": "2026-12-12T09:43:04.863Z",
+    "rankings_updated_at_iso": "2026-12-12T09:43:04.863000+00:00",
+    "total_character_count": 16992,
+    "total_entry_count": 895356,
+    "source_commit": "f6c904688a62dfd639e8f467381eab85b1b940a5",
+    "checksum": "cb729151f261715ecbcd87c3c6ba33453aa4513ca001b731a65eb841d02bccce"
+  },
+  "users_data_signature": "ef9b9691af86c4c63b83b29f29d6cbb553666c371cbd0face034cc3018323a6d",
+  "users_data_counts": {
+    "users": 17098,
+    "user_entry_details": 13873,
+    "all_users": 6040,
+    "all_user_entry_details": 4615
+  },
+  "users_data_sections": {
+    "users": {
+      "file_count": 17098,
+      "total_size_bytes": 2054830594,
+      "signature": "a5ec6663df0f38cad4a9c1339022da34c46c672293635949f2b1e6f9c802898d"
+    },
+    "user_entry_details": {
+      "file_count": 13873,
+      "total_size_bytes": 305328738,
+      "signature": "ed5441490f3f60a57e3d105cae427f209b1efca987505e36eb9d8c36c1958868"
+    },
+    "all_users": {
+      "file_count": 6040,
+      "total_size_bytes": 170463898,
+      "signature": "660e13c1ecbb9686bbb60e215c6b467b7e46697c1d1f80cd84bac1b4aeb232e5"
+    },
+    "all_user_entry_details": {
+      "file_count": 4615,
+      "total_size_bytes": 19968698,
+      "signature": "72f1e3758ae37fad56c0336c30df7f40d704e7bc38642caa5758b048759b80d9"
+    }
+  },
+  "sync_status": {
+    "generated_at_iso": "2026-12-12T10:12:04.470Z",
+    "has_content_change": true
+  }
+}
